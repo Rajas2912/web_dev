@@ -1,0 +1,83 @@
+﻿Program: 
+
+<?php 
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") { 
+
+    $name = $_POST['name']; 
+
+    $email = $_POST['email']; 
+
+ 
+
+    echo "<h2>Form Data Received</h2>"; 
+
+    echo "Name: " . $name . "<br>"; 
+
+    echo "Email: " . $email . "<br>"; 
+
+} 
+
+?> 
+
+Output: 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+Program: 
+
+<!DOCTYPE html> 
+
+<html> 
+
+<body> 
+
+ 
+
+<h2>User Form</h2> 
+
+ 
+
+<form action="process.php" method="post"> 
+
+  Name: <input type="text" name="name"><br><br> 
+
+  Email: <input type="email" name="email"><br><br> 
+
+  <input type="submit" value="Submit"> 
+
+</form> 
+
+ 
+
+</body> 
+
+</html> 
+
+ 
+
+Output:
